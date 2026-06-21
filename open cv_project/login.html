@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Language Detection - Login</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #4CAF50;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .login-container {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            max-width: 400px;
+            width: 100%;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .logo {
+            max-width: 50px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-size: 24px;
+            color: #333;
+        }
+
+        .login-form h2 {
+            margin-bottom: 20px;
+            font-size: 20px;
+            color: #333;
+        }
+
+        .login-form label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .login-form input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .remember-me {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .remember-me input {
+            margin-right: 5px;
+        }
+
+        .login-button {
+            width: 100%;
+            padding: 10px;
+            background-color: #007bff;
+            border: none;
+            border-radius: 4px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .login-button:hover {
+            background-color: #0056b3;
+        }
+
+        .alternative-login {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .alternative-login p {
+            margin-bottom: 10px;
+            color: #555;
+        }
+
+        .alternative-login button {
+            margin: 5px;
+            padding: 10px;
+            width: 45%;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .google-login {
+            background-color: #db4437;
+            color: white;
+        }
+
+        .facebook-login {
+            background-color: #4267b2;
+            color: white;
+        }
+
+        .links {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .links a {
+            color: #007bff;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        .links a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 12px;
+            color: #888;
+        }
+
+        footer a {
+            color: #888;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <header>
+            <img src="logo.png" alt="Website Logo" class="logo">
+            <h1>Sign Language Detection</h1>
+        </header>
+        <div class="login-form">
+            <h2>Login to Your Account</h2>
+            <form action="{{ url_for('login') }}" method="POST">
+                <label for="username">Username/Email:</label>
+                <input type="text" id="username" name="username" required>
+                
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+                
+                <div class="remember-me">
+                    <input type="checkbox" id="remember" name="remember">
+                    <label for="remember">Remember Me</label>
+                </div>
+                
+                <button type="submit" class="login-button">Sign In</button>
+                
+                <div class="alternative-login">
+                    <p>Or login with:</p>
+                    <button type="button" class="google-login">Google</button>
+                    <button type="button" class="facebook-login">Facebook</button>
+                </div>
+                
+                <div class="links">
+                    <a href="forgot-password.html">Forgot Password?</a>
+                    <a href="signup.html">Sign Up</a>
+                </div>
+            </form>
+        </div>
+        <footer>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms-of-service.html">Terms of Service</a>
+            <p>Need help? <a href="contact.html">Contact Support</a></p>
+        </footer>
+    </div>
+</body>
+</html>
+            
+               
+                
+                
+               
